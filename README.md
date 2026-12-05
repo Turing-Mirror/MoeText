@@ -4,7 +4,7 @@
 
 > 英文仓库名保持 `MoeText`，中文显示名「喵言喵」便于传播。
 
-由 [图灵镜 Turing Mirror](https://github.com/Turing-Mirror) 开发维护
+由 [Project TRM](https://github.com/Turing-Mirror) 开发维护
 
 [![Licence](https://img.shields.io/badge/LICENSE-MIT-green.svg?style=flat-square)](./LICENSE)
 
@@ -65,7 +65,7 @@ app/src/main/java/com/turingmirror/moetext/
 
 ## License
 
-[MIT](LICENSE) © 2026 Turing Mirror
+[MIT](LICENSE) © 2026 Project TRM
 
 ## 致谢
 
