@@ -80,7 +80,7 @@ internal fun StatusTab(
             )
             Spacer(Modifier.height(4.dp))
             Text(
-                "MoeText by Turing Mirror",
+                "MoeText by Project TRM",
                 fontSize = 15.sp,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
